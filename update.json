@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
+  "versionCode": 6,
+  "versionName": "1.5.0",
   "apkUrl": "https://t.me/friendshopupdates",
   "isMandatory": true,
   "packageName": "com.aistudio.friendshop.bxkrmq",
-  "isPublished": false
+  "isPublished": true
 }
